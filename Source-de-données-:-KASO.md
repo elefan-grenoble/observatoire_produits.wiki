@@ -18,6 +18,11 @@ Certains produits viennent sans code-barres, KASO s'occupe d'en générer un.
 - il commence (tout le temps ?) par 000
 - il n'est pas nécessairement valide ?
 
+### Pourquoi des erreurs de code-barres
+
+- le code-barres du produit peut avoir changé, mais cela n'a pas été mis à jour dans KASO
+- dans KASO un produit peut être rattaché à plusieurs code-barres (grâce à la table "Code Catalogue")
+
 ### Exemples
 
 |Produit|Image|Commentaire|

@@ -15,4 +15,12 @@ Outil pour vérifier si le code est valide : https://eancheck.com/
 ### Générer un code-barres
 
 Certains produits viennent sans code-barres, KASO s'occupe d'en générer un.
-- il commence souvent par 000000
+- il commence (tout le temps ?) par 000
+- il n'est pas nécessairement valide ?
+
+### Exemples
+
+|Produit|Image|Commentaire|
+|---|---|---|
+|riz (vrac)|<img src="https://github.com/elefan-grenoble/observatoire_produits/assets/7147385/f969a12b-6634-4773-b4c0-8b5749c47990" alt="" height="200"/>|code-barres valide|
+|bouteilles de vin|<img src="https://github.com/elefan-grenoble/observatoire_produits/assets/7147385/61771daf-6ef6-4909-8c47-a530acf79893" alt="" height="200"/>|code-barres non valides|

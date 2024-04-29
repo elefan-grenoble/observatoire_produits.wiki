@@ -12,7 +12,7 @@ https://fr.openfoodfacts.org/
 
 ### Origine des produits
 
-- https://cestemballepresdechezvous.fr/
+- https://cestemballepresdechezvous.fr
 
 ### Prix des produits
 
@@ -28,6 +28,14 @@ https://fr.openfoodfacts.org/
 ### API
 
 https://openfoodfacts.github.io/openfoodfacts-server/api/
+
+### Librairie Python
+
+https://github.com/openfoodfacts/openfoodfacts-python
+
+### Exports spécifiques
+
+https://support.openfoodfacts.org/help/fr-fr/12-donnees-api/89-je-souhaite-un-export-csv-pour-un-pays-une-marque-en-particulier
 
 ### Moteur de recherche search-a-licious
 
